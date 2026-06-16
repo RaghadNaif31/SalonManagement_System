@@ -1,0 +1,8 @@
+com\mycompany\azores_salon\Booking.class
+com\mycompany\azores_salon\Payment.class
+com\mycompany\azores_salon\UsersManagement$User.class
+com\mycompany\azores_salon\ServiceManagement$Service.class
+com\mycompany\azores_salon\UsersManagement.class
+com\mycompany\azores_salon\Booking$Appointment.class
+com\mycompany\azores_salon\Azores_Salon.class
+com\mycompany\azores_salon\ServiceManagement.class
